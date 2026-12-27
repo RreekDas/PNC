@@ -1,0 +1,11 @@
+services:
+  partner-portal:
+    build: .
+    container_name: purusattyamam-partner-portal
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOST=0.0.0.0

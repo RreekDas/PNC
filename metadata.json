@@ -1,0 +1,8 @@
+{
+  "name": "Remix PURUSATTYAMAM NET COM — Partner Portal",
+  "description": "ISP Partner Portal for South Kolkata Cluster (KOL-S-04) featuring automated WhatsApp \u0026 SMS dunning reminders, subscriber management, instant plan recharges, wallet ledger, support tickets, and OLT fiber health monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
